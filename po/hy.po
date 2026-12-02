@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: io.elementary.shortcut-overlay\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-28 21:45+0000\n"
-"PO-Revision-Date: 2026-11-24 21:04+0000\n"
+"PO-Revision-Date: 2026-12-03 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "shortcut-overlay/hy/>\n"
@@ -149,7 +149,7 @@ msgstr "Նկարել ամբողջ էկրանը՝"
 
 #: src/Views/ShortcutsView.vala:147
 msgid "Copy the whole screen to clipboard:"
-msgstr "Պատճենել ամբողջ էկրանը Սեղմատախտակ՝"
+msgstr "Պատճենել ամբողջ էկրանը սեղմատախտակին՝"
 
 #: src/Views/ShortcutsView.vala:148
 msgid "Grab the current window:"
@@ -157,7 +157,7 @@ msgstr "Նկարել ընթացիկ պատուհանը՝"
 
 #: src/Views/ShortcutsView.vala:149
 msgid "Copy the current window to clipboard:"
-msgstr "Պատճենել ընթացիկ պատուհանը Սեղմատախտակ՝"
+msgstr "Պատճենել ընթացիկ պատուհանը սեղմատախտակին՝"
 
 #: src/Views/ShortcutsView.vala:150
 msgid "Select an area to grab:"
@@ -165,4 +165,4 @@ msgstr "Ընտրել նկարվող տարածքը՝"
 
 #: src/Views/ShortcutsView.vala:151
 msgid "Copy an area to clipboard:"
-msgstr "Պատճենել տարածքը Սեղմատախտակ՝"
+msgstr "Պատճենել տարածքը սեղմատախտակին՝"
