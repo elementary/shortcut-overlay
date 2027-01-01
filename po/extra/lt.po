@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-28 21:45+0000\n"
+"POT-Creation-Date: 2027-01-01 16:13+0000\n"
 "PO-Revision-Date: 2020-01-18 02:07+0000\n"
 "Last-Translator: Daniel Foré <daniel@elementary.io>\n"
 "Language-Team: Lithuanian <https://l10n.elementary.io/projects/desktop/"
@@ -41,6 +41,12 @@ msgstr "Rodyti sistemos klaviatūros susiejimus"
 #| msgid "cheatsheet;shortcut;overlay;"
 msgid "cheatsheet;shortcut;overlay;keyboard;"
 msgstr "susiejimai;perdanga;spartieji klavišai;susiejimas;trumpiniai;"
+
+#: data/shortcut-overlay.metainfo.xml.in:13
+#, fuzzy
+#| msgid "Shortcut Overlay"
+msgid "A native OS-wide shortcut overlay."
+msgstr "Susiejimų perdanga"
 
 #: data/shortcut-overlay.metainfo.xml.in:35
 msgid "elementary, Inc."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-28 21:45+0000\n"
+"POT-Creation-Date: 2027-01-01 16:13+0000\n"
 "PO-Revision-Date: 2026-10-03 18:03+0000\n"
 "Last-Translator: Flynn <flynn@users.noreply.l10n.elementaryos.org>\n"
 "Language-Team: Cornish <https://l10n.elementaryos.org/projects/desktop/"
@@ -40,6 +40,12 @@ msgstr "Gweles kesunyansow bysowek an kevreyth"
 #: data/shortcut-overlay.desktop.in:12
 msgid "cheatsheet;shortcut;overlay;keyboard;"
 msgstr ""
+
+#: data/shortcut-overlay.metainfo.xml.in:13
+#, fuzzy
+#| msgid "Shortcut Overlay"
+msgid "A native OS-wide shortcut overlay."
+msgstr "Gorwiskas Kesunyansow"
 
 #: data/shortcut-overlay.metainfo.xml.in:35
 msgid "elementary, Inc."

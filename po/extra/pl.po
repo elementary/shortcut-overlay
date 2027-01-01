@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-28 21:45+0000\n"
+"POT-Creation-Date: 2027-01-01 16:13+0000\n"
 "PO-Revision-Date: 2024-06-12 12:35+0000\n"
 "Last-Translator: Marcin Serwin <marcin.serwin0@protonmail.com>\n"
 "Language-Team: Polish <https://l10n.elementary.io/projects/desktop/shortcut-"
@@ -35,6 +35,12 @@ msgstr "Wyświetl skróty klawiszowe systemu"
 #: data/shortcut-overlay.desktop.in:12
 msgid "cheatsheet;shortcut;overlay;keyboard;"
 msgstr "ściągawka;skrót;nakładka;klawiatura;"
+
+#: data/shortcut-overlay.metainfo.xml.in:13
+#, fuzzy
+#| msgid "Shortcut Overlay"
+msgid "A native OS-wide shortcut overlay."
+msgstr "Nakładka skrótów"
 
 #: data/shortcut-overlay.metainfo.xml.in:35
 msgid "elementary, Inc."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-28 21:45+0000\n"
+"POT-Creation-Date: 2027-01-01 16:13+0000\n"
 "PO-Revision-Date: 2025-05-31 18:55+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://l10n.elementaryos.org/projects/"
@@ -38,6 +38,12 @@ msgstr "Vis systemtastatursnarveier"
 #| msgid "cheatsheet;shortcut;overlay;"
 msgid "cheatsheet;shortcut;overlay;keyboard;"
 msgstr "jukselapp;snarvei;"
+
+#: data/shortcut-overlay.metainfo.xml.in:13
+#, fuzzy
+#| msgid "Shortcut Overlay"
+msgid "A native OS-wide shortcut overlay."
+msgstr "Snarveisoverlag"
 
 #: data/shortcut-overlay.metainfo.xml.in:35
 msgid "elementary, Inc."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-28 21:45+0000\n"
+"POT-Creation-Date: 2027-01-01 16:13+0000\n"
 "PO-Revision-Date: 2019-11-08 16:24+0000\n"
 "Last-Translator: Shtonchjo <shtonchjo@gmail.com>\n"
 "Language-Team: Esperanto <https://l10n.elementary.io/projects/desktop/"
@@ -40,6 +40,12 @@ msgstr "Vidi sistemajn fulmklavojn"
 #| msgid "cheatsheet;shortcut;overlay;"
 msgid "cheatsheet;shortcut;overlay;keyboard;"
 msgstr "gvidfolio;fulmklavo;klavarokomando;"
+
+#: data/shortcut-overlay.metainfo.xml.in:13
+#, fuzzy
+#| msgid "Shortcut Overlay"
+msgid "A native OS-wide shortcut overlay."
+msgstr "Fulmklava listo"
 
 #: data/shortcut-overlay.metainfo.xml.in:35
 msgid "elementary, Inc."
